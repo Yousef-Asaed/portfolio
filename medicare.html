@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MediCare Pro: Krankenhaus-Verwaltungssystem mit React, Node.js, Express und MySQL.">
+    <title>MediCare Pro – Yousef Asaed</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="kopf kopf-projekt">
+        <div class="inhalt">
+            <a class="zurueck" href="index.html#projekte">Alle Projekte</a>
+            <h1>MediCare Pro</h1>
+            <p class="rolle">Verwaltungssystem für ein Krankenhaus</p>
+        </div>
+    </header>
+
+    <main class="inhalt">
+        <section>
+            <h2>Das Projekt</h2>
+            <dl class="technik">
+                <div><dt>Oberfläche</dt><dd>React mit Vite</dd></div>
+                <div><dt>Server</dt><dd>Node.js mit Express</dd></div>
+                <div><dt>Datenbank</dt><dd>MySQL 8</dd></div>
+                <div><dt>Bezahlung</dt><dd>Stripe und PayPal</dd></div>
+                <div><dt>Sprachen</dt><dd>Deutsch, Englisch und Arabisch</dd></div>
+                <div><dt>Betrieb</dt><dd>Docker Compose</dd></div>
+            </dl>
+
+            <h3>Die Aufgabe</h3>
+            <p class="text">
+                In einem Krankenhaus arbeiten viele Berufsgruppen mit denselben Daten,
+                aber nicht jeder darf alles sehen. Der Empfang braucht Termine, aber keine
+                Diagnosen. Patienten dürfen nur ihre eigenen Befunde lesen.
+            </p>
+
+            <h3>Meine Lösung</h3>
+            <div class="punkte">
+                <div class="punkt">
+                    <h4>Fünf Rollen</h4>
+                    <p>Admin, Arzt, Pflege, Verwaltung und Patient haben eigene Rechte. Der Server prüft sie bei jeder Anfrage.</p>
+                </div>
+                <div class="punkt">
+                    <h4>Verschlüsselte Befunde</h4>
+                    <p>Medizinische Inhalte werden mit AES-256 verschlüsselt gespeichert und sind in der Datenbank nicht lesbar.</p>
+                </div>
+                <div class="punkt">
+                    <h4>Lückenlos nachvollziehbar</h4>
+                    <p>Wer eine Akte öffnet oder ändert, wird protokolliert. Die Datenbank verhindert, dass das Protokoll geändert wird.</p>
+                </div>
+            </div>
+
+            <h3>Was ich gelernt habe</h3>
+            <p class="text">
+                Zwei Personen können im selben Moment denselben Termin buchen. Deshalb
+                sperrt die Datenbank den Zeitraum während der Buchung, und nur die erste
+                Buchung gelingt. Beim Entwickeln habe ich KI-Werkzeuge als Unterstützung genutzt.
+            </p>
+        </section>
+
+        <section id="bilder">
+            <h2>Einblicke in das System</h2>
+            <p class="text hinweis">Alle Bilder zeigen die Demoversion mit erfundenen Personen und Daten.</p>
+
+            <figure>
+                <img src="bilder/medicare/uebersicht.png" alt="Startseite mit Terminen des Tages und Kennzahlen">
+                <figcaption>Übersicht für den Arbeitstag</figcaption>
+            </figure>
+
+            <figure>
+                <img src="bilder/medicare/termine.png" alt="Wochenkalender mit Terminen nach Arzt und Abteilung">
+                <figcaption>Wochenkalender mit Terminbuchung</figcaption>
+            </figure>
+
+            <figure>
+                <img src="bilder/medicare/patienten.png" alt="Patientenliste mit Aktennummer, Krankenkasse und Status">
+                <figcaption>Patientenliste mit Suche und Filter</figcaption>
+            </figure>
+
+            <figure>
+                <img src="bilder/medicare/befunde.png" alt="Befunde als Entwurf oder final, geordnet nach Art">
+                <figcaption>Befunde nach Art und Status</figcaption>
+            </figure>
+
+            <figure>
+                <img src="bilder/medicare/verwaltung.png" alt="Benutzerverwaltung mit Rollen">
+                <figcaption>Benutzer und Rollen verwalten</figcaption>
+            </figure>
+
+            <figure>
+                <img src="bilder/medicare/arabisch.png" alt="Arabische Oberfläche mit Schreibrichtung von rechts nach links">
+                <figcaption>Arabische Oberfläche von rechts nach links</figcaption>
+            </figure>
+        </section>
+
+        <nav class="weiter" aria-label="Weiteres Projekt">
+            <span>Weiteres Projekt</span>
+            <a class="mehr" href="techwelt.html">TechWelt</a>
+        </nav>
+    </main>
+
+    <footer class="fuss">
+        <div class="inhalt">
+            <p>Yousef Asaed, Innsbruck</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio von Yousef Asaed: Online-Shop TechWelt mit C#, ASP.NET Core MVC und MySQL.">
+    <meta name="description" content="Portfolio von Yousef Asaed: Webanwendungen mit C#, ASP.NET Core, React und MySQL.">
     <title>Yousef Asaed – Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
@@ -14,17 +14,54 @@
             <p class="rolle">Angehender Softwareentwickler aus Innsbruck</p>
             <p class="kopf-text">
                 Ich komme aus der Anlagentechnik und entwickle Webanwendungen
-                mit C# und ASP.NET Core.
+                mit C#, ASP.NET Core und React.
             </p>
             <div class="knoepfe">
-                <a class="knopf" href="#projekt">Projekt ansehen</a>
-                <a class="knopf knopf-hell" href="#bilder">Bilder ansehen</a>
+                <a class="knopf" href="#projekte">Projekte ansehen</a>
+                <a class="knopf knopf-hell" href="#ueber-mich">Über mich</a>
             </div>
         </div>
     </header>
 
     <main class="inhalt">
-        <section>
+        <section id="projekte">
+            <h2>Projekte</h2>
+
+            <article class="projekt">
+                <a class="projekt-bild" href="medicare.html" tabindex="-1" aria-hidden="true">
+                    <img src="bilder/medicare/uebersicht.png" alt="">
+                </a>
+                <div>
+                    <h3>MediCare Pro</h3>
+                    <p>
+                        Verwaltungssystem für ein Krankenhaus: Termine, Patientenakten,
+                        Befunde und Rechnungen. Jede Berufsgruppe sieht nur, was sie braucht.
+                    </p>
+                    <p class="stack">React, Node.js, Express, MySQL, Docker</p>
+                    <a class="mehr" href="medicare.html">MediCare Pro im Detail</a>
+                </div>
+            </article>
+
+            <article class="projekt">
+                <a class="projekt-bild" href="techwelt.html" tabindex="-1" aria-hidden="true">
+                    <span class="demo-rahmen">
+                        <span class="demo-leiste">✦ Demoversion – Testdaten</span>
+                        <img src="bilder/startseite.png" alt="">
+                    </span>
+                </a>
+                <div>
+                    <h3>TechWelt</h3>
+                    <p>
+                        Online-Shop für Computer, Handys und Zubehör mit Online-Bezahlung.
+                        Bewerten kann ein Produkt nur, wer es gekauft hat.
+                    </p>
+                    <p class="stack">C#, ASP.NET Core MVC, MySQL, Stripe</p>
+                    <a class="mehr" href="techwelt.html">TechWelt im Detail</a>
+                </div>
+            </article>
+        </section>
+
+        <section id="ueber-mich" class="letzter">
             <h2>Über mich</h2>
             <p class="text">
                 Ich arbeite als Anlagentechniker in Tirol und habe eine Ausbildung
@@ -40,84 +77,12 @@
                 <li class="ziel"><strong>Software</strong><span>Mein Ziel</span></li>
             </ol>
         </section>
-
-        <section id="projekt">
-            <h2>Mein Projekt: TechWelt</h2>
-            <p class="text">Ein Online-Shop für Computer, Handys und Zubehör.</p>
-
-            <dl class="technik">
-                <div><dt>Backend</dt><dd>C# und ASP.NET Core MVC (.NET 10)</dd></div>
-                <div><dt>Datenbank</dt><dd>MySQL mit Entity Framework Core</dd></div>
-                <div><dt>Bezahlung</dt><dd>Stripe</dd></div>
-                <div><dt>Sprachen</dt><dd>Deutsch, Englisch und Arabisch</dd></div>
-                <div><dt>Lager</dt><dd>Barcode-Scanner für die Artikelverwaltung</dd></div>
-                <div><dt>Bewertungen</dt><dd>Nur nach geprüftem Kauf</dd></div>
-            </dl>
-
-            <h3>Die Aufgabe</h3>
-            <p class="text">
-                Ein Online-Shop braucht mehr als eine Produktliste: Kunden sollen
-                sicher bezahlen und ehrliche Bewertungen lesen können. Der Betreiber
-                soll Produkte und Bestellungen einfach verwalten.
-            </p>
-
-            <h3>Meine Lösung</h3>
-            <div class="punkte">
-                <div class="punkt">
-                    <h4>Sichere Anmeldung</h4>
-                    <p>Passwörter werden nur als Hash gespeichert. Nach fünf Fehlversuchen wird das Konto für 15 Minuten gesperrt.</p>
-                </div>
-                <div class="punkt">
-                    <h4>Echte Bewertungen</h4>
-                    <p>Der Server prüft vor dem Speichern, ob der Kunde das Produkt gekauft und bezahlt hat.</p>
-                </div>
-                <div class="punkt">
-                    <h4>Drei Sprachen</h4>
-                    <p>Der Shop funktioniert auf Deutsch, Englisch und Arabisch, auch mit Schreibrichtung von rechts nach links.</p>
-                </div>
-            </div>
-
-            <h3>Was ich gelernt habe</h3>
-            <p class="text">
-                Eine Prüfung im Browser reicht nicht aus: Wichtige Regeln muss
-                immer auch der Server kontrollieren. Beim Entwickeln habe ich
-                KI-Werkzeuge als Unterstützung genutzt.
-            </p>
-        </section>
-
-        <section id="bilder">
-            <h2>Einblicke in den Shop</h2>
-
-            <figure>
-                <img src="bilder/startseite.png" alt="Startseite des Online-Shops TechWelt">
-                <figcaption>Startseite des Shops</figcaption>
-            </figure>
-
-            <figure>
-                <img src="bilder/kategorien.png" alt="Produktübersicht mit Filter nach Kategorien">
-                <figcaption>Produkte nach Kategorien filtern</figcaption>
-            </figure>
-
-            <figure>
-                <img src="bilder/produkte.png" alt="Produktverwaltung im Admin-Bereich">
-                <figcaption>Admin-Bereich: Produkte verwalten</figcaption>
-            </figure>
-
-            <figure>
-                <img src="bilder/produkt.png" alt="Produkt im Online-Shop TechWelt">
-                <figcaption>Produktseite mit Preis und Bewertungsbereich</figcaption>
-            </figure>
-
-            <figure>
-                <img src="bilder/sterne-uebersicht.png" alt="Sterne-Übersicht mit Durchschnitt und Verteilung">
-                <figcaption>Durchschnitt und Verteilung der Sterne (Testdaten)</figcaption>
-            </figure>
-
-            <figure>
-                <img src="bilder/admin.png" alt="Geöffnetes Admin-Menü im Shop">
-                <figcaption>Admin-Menü mit allen Verwaltungsseiten</figcaption>
-            </figure>
-        </section>
     </main>
+
+    <footer class="fuss">
+        <div class="inhalt">
+            <p>Yousef Asaed, Innsbruck</p>
+        </div>
+    </footer>
 </body>
 </html>
