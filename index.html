@@ -85,7 +85,11 @@
                 Sie suchen Verstärkung für Ihr Entwicklerteam oder haben eine Frage
                 zu meinen Projekten? Ich freue mich über Ihre Nachricht.
             </p>
-            <a class="kontakt-mail" href="mailto:yousef.asaed.dev@gmail.com">yousef.asaed.dev@gmail.com</a>
+            <div class="kontakt-zeile">
+                <a class="kontakt-mail" id="mail-adresse" href="mailto:yousef.asaed.dev@gmail.com">yousef.asaed.dev@gmail.com</a>
+                <button class="kopieren" id="mail-kopieren" type="button" hidden>E-Mail-Adresse kopieren</button>
+                <span class="kopiert" id="mail-status" role="status"></span>
+            </div>
             <p class="kontakt-github">
                 Mein Profil auf GitHub:
                 <a class="mehr" href="https://github.com/Yousef-Asaed">Yousef-Asaed</a>
@@ -99,5 +103,26 @@
             <a href="mailto:yousef.asaed.dev@gmail.com">yousef.asaed.dev@gmail.com</a>
         </div>
     </footer>
+
+    <script>
+        // Kopiert die E-Mail-Adresse, auch wenn kein Mailprogramm eingerichtet ist
+        const adresse = document.getElementById("mail-adresse");
+        const knopf = document.getElementById("mail-kopieren");
+        const status = document.getElementById("mail-status");
+
+        knopf.hidden = false;
+
+        knopf.addEventListener("click", async () => {
+            try {
+                await navigator.clipboard.writeText(adresse.textContent);
+                status.textContent = "Kopiert";
+            } catch {
+                // Kopieren nicht erlaubt: Adresse nur markieren
+                getSelection().selectAllChildren(adresse);
+                status.textContent = "Bitte die markierte Adresse kopieren";
+            }
+            setTimeout(() => { status.textContent = ""; }, 4000);
+        });
+    </script>
 </body>
 </html>
